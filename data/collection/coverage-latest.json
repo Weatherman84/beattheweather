@@ -1,5 +1,5 @@
 {
-  "active_warning_count": 7,
+  "active_warning_count": 15,
   "archive_partitions": 789,
   "archive_rows": 793199,
   "archive_status": "verified",
@@ -9,10 +9,10 @@
     "missing_slots": 0,
     "runs": 0
   },
-  "checked_at": "2026-12-03T00:27:56.221277+00:00",
+  "checked_at": "2026-12-04T03:11:39.228371+00:00",
   "collector_version": "10.7.10",
   "database_bytes": 2519040,
-  "warning_count": 7,
+  "warning_count": 15,
   "warnings": [
     {
       "active": true,
@@ -24,54 +24,126 @@
       "active": true,
       "airport": "LEMD",
       "checkpoint": "D-1 @20",
-      "message": "LEMD: D-1 @20 is missing for 2026-12-03.",
+      "message": "LEMD: D-1 @20 is missing for 2026-12-04.",
       "severity": "error",
-      "target_date": "2026-12-03",
+      "target_date": "2026-12-04",
       "type": "checkpoint_missing"
     },
     {
       "active": true,
       "airport": "EHAM",
       "checkpoint": "D-1 @20",
-      "message": "EHAM: D-1 @20 is missing for 2026-12-03.",
+      "message": "EHAM: D-1 @20 is missing for 2026-12-04.",
       "severity": "error",
-      "target_date": "2026-12-03",
+      "target_date": "2026-12-04",
       "type": "checkpoint_missing"
     },
     {
       "active": true,
       "airport": "EPWA",
       "checkpoint": "D-1 @20",
-      "message": "EPWA: D-1 @20 is missing for 2026-12-03.",
+      "message": "EPWA: D-1 @20 is missing for 2026-12-04.",
       "severity": "error",
-      "target_date": "2026-12-03",
+      "target_date": "2026-12-04",
       "type": "checkpoint_missing"
+    },
+    {
+      "active": true,
+      "age_minutes": 146241.7,
+      "airport": "LTAC",
+      "data_type": "METAR",
+      "message": "LTAC: METAR is 146242 minutes old.",
+      "severity": "warning",
+      "type": "source_stale"
+    },
+    {
+      "active": true,
+      "age_minutes": 146228.6,
+      "airport": "LTAC",
+      "data_type": "forecast",
+      "message": "LTAC: forecast is 146229 minutes old.",
+      "severity": "warning",
+      "type": "source_stale"
+    },
+    {
+      "active": true,
+      "age_minutes": 146287.0,
+      "airport": "LTAC",
+      "data_type": "TAF",
+      "message": "LTAC: TAF is 146287 minutes old.",
+      "severity": "warning",
+      "type": "source_stale"
+    },
+    {
+      "active": true,
+      "age_minutes": 166811.7,
+      "airport": "LTAC",
+      "data_type": "market",
+      "message": "LTAC: market is 166812 minutes old.",
+      "severity": "warning",
+      "type": "source_stale"
     },
     {
       "active": true,
       "airport": "LTAC",
       "checkpoint": "D-1 @20",
-      "message": "LTAC: D-1 @20 is missing for 2026-12-03.",
+      "message": "LTAC: D-1 @20 is missing for 2026-12-04.",
       "severity": "error",
-      "target_date": "2026-12-03",
+      "target_date": "2026-12-04",
       "type": "checkpoint_missing"
+    },
+    {
+      "active": true,
+      "age_minutes": 146241.7,
+      "airport": "LTFM",
+      "data_type": "METAR",
+      "message": "LTFM: METAR is 146242 minutes old.",
+      "severity": "warning",
+      "type": "source_stale"
+    },
+    {
+      "active": true,
+      "age_minutes": 146353.5,
+      "airport": "LTFM",
+      "data_type": "forecast",
+      "message": "LTFM: forecast is 146354 minutes old.",
+      "severity": "warning",
+      "type": "source_stale"
+    },
+    {
+      "active": true,
+      "age_minutes": 146287.0,
+      "airport": "LTFM",
+      "data_type": "TAF",
+      "message": "LTFM: TAF is 146287 minutes old.",
+      "severity": "warning",
+      "type": "source_stale"
+    },
+    {
+      "active": true,
+      "age_minutes": 146227.9,
+      "airport": "LTFM",
+      "data_type": "market",
+      "message": "LTFM: market is 146228 minutes old.",
+      "severity": "warning",
+      "type": "source_stale"
     },
     {
       "active": true,
       "airport": "LTFM",
       "checkpoint": "D-1 @20",
-      "message": "LTFM: D-1 @20 is missing for 2026-12-03.",
+      "message": "LTFM: D-1 @20 is missing for 2026-12-04.",
       "severity": "error",
-      "target_date": "2026-12-03",
+      "target_date": "2026-12-04",
       "type": "checkpoint_missing"
     },
     {
       "active": true,
       "airport": "EDDM",
       "checkpoint": "D-1 @20",
-      "message": "EDDM: D-1 @20 is missing for 2026-12-03.",
+      "message": "EDDM: D-1 @20 is missing for 2026-12-04.",
       "severity": "error",
-      "target_date": "2026-12-03",
+      "target_date": "2026-12-04",
       "type": "checkpoint_missing"
     }
   ]
