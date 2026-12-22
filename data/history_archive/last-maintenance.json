@@ -2,7 +2,7 @@
   "after": {
     "database": "/home/runner/work/beattheweather/beattheweather/data/weatherman.db",
     "database_bytes": 2519040,
-    "generated_at": "2026-12-21T08:53:08.125560+00:00",
+    "generated_at": "2026-12-22T08:53:08.096557+00:00",
     "indexes": [
       {
         "bytes": 4096,
@@ -664,7 +664,7 @@
   "before": {
     "database": "/home/runner/work/beattheweather/beattheweather/data/weatherman.db",
     "database_bytes": 2519040,
-    "generated_at": "2026-12-21T08:52:37.797489+00:00",
+    "generated_at": "2026-12-22T08:52:28.377656+00:00",
     "indexes": [
       {
         "bytes": 4096,
